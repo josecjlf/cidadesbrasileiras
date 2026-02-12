@@ -1,5 +1,7 @@
 # Projeto de análise de cidades brasileiras com Power BI
 
+![alt text](image.png)
+
 ## Descrição
 
 Este projeto apresenta uma análise de indicadores socioeconômicos de cidades brasileiras por meio do Power BI, utilizando dados públicos divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O foco está no cruzamento de variáveis como IDHM, PIB, população e outros indicadores relevantes, com o objetivo de identificar padrões e diferenças regionais.
@@ -36,3 +38,5 @@ O projeto contempla:
 
 * Power BI Desktop
 * Linguagem DAX
+
+
